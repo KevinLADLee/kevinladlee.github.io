@@ -5,8 +5,8 @@
 cv_pdf: /assets/pdf/cv.pdf # path to your CV PDF file
 email: redacted@example.invalid # your email address
 github: KevinLADLee # your GitHub username
-google_scholar_id: 8HHQlxkAAAAJ # your Google Scholar ID
-linkedin: # your LinkedIn username
+# google_scholar_id: 8HHQlxkAAAAJ # your Google Scholar ID
+# linkedin: # your LinkedIn username
 # rss_icon: true # comment this line to hide the RSS icon
 # inspirehep_id: # Inspire HEP author ID
 # wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
