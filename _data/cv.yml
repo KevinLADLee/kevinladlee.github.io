@@ -1,97 +1,81 @@
-- title: General Information
-  type: map
-  contents:
-    - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
-    - name: Languages
-      value: English, German
-
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
-      description:
-        - Description 1.
-        - Description 2.
+    - title: Master of Philosophy in Robotics and Autonomous Systems
+      institution: The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China
+      year: 2022 - 2024
+      description: Red Bird Program
+    - title: Bachelor of Engineering in Computer Science and Technology
+      institution: Southern University of Science and Technology, Shenzhen, China
+      year: 2014 - 2018
 
-- title: Experience
+- title: Work Experience
   type: time_table
   contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
+    - title: Research Assistant
+      institution: ZJU-FASTLAB, Huzhou Institute, Zhejiang University
+      year: Apr 2022 - Aug 2022
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
+        - Research on differential flatness-based vehicle planning algorithm (<a href="https://www.bilibili.com/video/BV1SB4y1G7By">dftpav</a>)
+        - Ported drone navigation frameworks (EgoPlanner, EgoSwarm) to domestic platforms and optimized performance
+    - title: Research Assistant (Engineer)
+      institution: Southern University of Science and Technology
+      year: Mar 2019 - Mar 2022
       description:
-        - Description 1.
-        - Description 2.
-
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
+        - Built autonomous driving data collection platform based on BYD Qin, helped develop SUSTechPOINTS data annotation tool
+        - Developed automatic parking simulator and research tools based on CARLA simulator
+        - Contributor to CARLA simulator and ros-bridge
+        - Built algorithm framework for research applications including behavior decision (BT), path planning (Hybrid A* + OBCA), and trajectory tracking (PurePursuit, PID, MPC)
+        - Customized research platforms such as omnidirectional wheel mobile robots
+        - Collaborated on autonomous driving and federated learning research (CarlaINVS, CarlaFLCAV)
+    - title: Intern -> Robotics Algorithm Engineer
+      institution: DJI (Shenzhen, China)
+      year: Nov 2017 - Feb 2019
       description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
+        - Developed <a href="https://github.com/RoboMaster/RoboRTS">RoboRTS</a> framework for robot real-time strategy research (one of four main developers)
+        - Participated in RoboMaster AI Challenge (ICRA 2018, ICRA 2019), assisted with rule-making and team training
+        - Developed 2D LiDAR SLAM and autonomous exploration algorithms for AI Challenge official robots
+        - Open sourced <a href="https://github.com/KevinLADLee/RoboRTS-Edu-SLAM">RoboRTS-SLAM-Edu</a>
+        - Participated in design and development of RoboMaster AI official robots
 
 - title: Open Source Projects
   type: time_table
   contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
+    - title: <a href="https://github.com/RoboMaster/RoboRTS">RoboRTS</a>
+      year: 2017-2019
+      description: An open-source framework for robot real-time strategy research, used in ICRA RoboMaster 2018/2019 AI Challenge. 787 stars, 346 forks. Related projects: RoboRTS-Edu-SLAM, RoboRTS-Tutorial.
+    - title: <a href="https://github.com/KevinLADLee/carla_dataset_tools">carla_dataset_tools</a>
+      year: 2020-2022
+      description: Data collection tool based on Carla Python API. 73 stars, 17 forks. Related projects: <a href="https://github.com/SIAT-INVS/CarlaFLCAV">CarlaFLCAV</a> (82 stars), <a href="https://github.com/zijianzhang/CARLA_INVS">CARLA_INVS</a> (55 stars).
 
 - title: Honors and Awards
   type: time_table
   contents:
-    - year: 1921
+    - year: 2016
       items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
-      items:
-        - Max Planck Medal
+        - Provincial Second Prize, RoboMaster 2016
 
 - title: Academic Interests
   type: nested_list
   contents:
-    - title: Topic 1.
+    - title: Robotics
       items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
+        - Autonomous Driving
+        - Motion Planning
+        - SLAM
+    - title: Computer Vision
       items:
-        - Description 1.
-        - Description 2.
+        - Point Cloud Processing
+        - Sensor Fusion
+    - title: Machine Learning
+      items:
+        - Federated Learning
+        - Reinforcement Learning
 
-- title: Other Interests
+- title: Skills
   type: list
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - <u>Programming:</u> C++, Python, Bash
+    - <u>Robotics:</u> ROS, ROS2
+    - <u>Tools:</u> Git, Docker, LaTeX, SolidWorks, UE4
+    - <u>Languages:</u> Chinese (Native), English (Fluent in reading, writing, and daily conversation)
