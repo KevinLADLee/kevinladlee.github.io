@@ -43,10 +43,10 @@
   contents:
     - title: <a href="https://github.com/RoboMaster/RoboRTS">RoboRTS</a>
       year: 2017-2019
-      description: An open-source framework for robot real-time strategy research, used in ICRA RoboMaster 2018/2019 AI Challenge. 787 stars, 346 forks. Related projects: RoboRTS-Edu-SLAM, RoboRTS-Tutorial.
+      description: "An open-source framework for robot real-time strategy research, used in ICRA RoboMaster 2018/2019 AI Challenge. 787 stars, 346 forks. Related projects: RoboRTS-Edu-SLAM, RoboRTS-Tutorial."
     - title: <a href="https://github.com/KevinLADLee/carla_dataset_tools">carla_dataset_tools</a>
       year: 2020-2022
-      description: Data collection tool based on Carla Python API. 73 stars, 17 forks. Related projects: <a href="https://github.com/SIAT-INVS/CarlaFLCAV">CarlaFLCAV</a> (82 stars), <a href="https://github.com/zijianzhang/CARLA_INVS">CARLA_INVS</a> (55 stars).
+      description: "Data collection tool based on Carla Python API. 73 stars, 17 forks. Related projects: <a href=https://github.com/SIAT-INVS/CarlaFLCAV>CarlaFLCAV</a> (82 stars), <a href=https://github.com/zijianzhang/CARLA_INVS>CARLA_INVS</a> (55 stars)."
 
 - title: Honors and Awards
   type: time_table
