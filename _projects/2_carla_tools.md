@@ -24,7 +24,7 @@ github: KevinLADLee/carla_dataset_tools
 
 ## Impact
 
-- 73+ stars on GitHub
-- 17+ forks
+- 140+ stars on GitHub
+- 28+ forks
 - Used in multiple autonomous driving research publications
 - Supports federated learning research for autonomous vehicles

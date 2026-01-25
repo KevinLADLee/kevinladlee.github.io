@@ -24,7 +24,7 @@ github: RoboMaster/RoboRTS
 
 ## Impact
 
-- 787+ stars on GitHub
-- 346+ forks
+- 870+ stars on GitHub
+- 350+ forks
 - Used in ICRA RoboMaster AI Challenge 2018/2019
 - Framework for official AI Challenge robots
