@@ -33,6 +33,27 @@ a {
   text-underline-offset: 0.18em;
 }
 
+::selection {
+  color: var(--global-text-color);
+  background: var(--selection-bg);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 3px;
+}
+
+.biography,
+.affiliation,
+.updates {
+  a:not(:hover) {
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 28%, transparent);
+    text-decoration-thickness: 1px;
+  }
+}
+
 #navbar {
   padding: 0;
   opacity: 1;
@@ -165,7 +186,7 @@ a {
     inset: -18% -46%;
     background: url("../img/contours.svg") center / cover no-repeat;
     mask-image: radial-gradient(ellipse, #000 30%, transparent 71%);
-    opacity: 0.37;
+    opacity: 0.28;
   }
 
   figure {
