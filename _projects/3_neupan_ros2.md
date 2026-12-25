@@ -1,8 +1,9 @@
 ---
 layout: page
-title: NeuPAN ROS2
-description: End-to-end model-based learning for direct point robot navigation
-img: https://raw.githubusercontent.com/KevinLADLee/neupan_ros2/main/docs/neupan_arch.png
+title: NeuPAN ROS 2
+description: A ROS 2 implementation of NeuPAN that maps laser scans to robot velocity commands.
+img: /assets/img/neupan-ros.webp
+image_alt: NeuPAN navigation in a simulated maze
 importance: 3
 category: Robotics
 github: KevinLADLee/neupan_ros2

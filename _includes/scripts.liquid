@@ -157,6 +157,10 @@
   <script src="{{ '/assets/js/tooltips-setup.js' | relative_url | bust_file_cache }}"></script>
 {% endif %}
 
+{% if page.selected_papers or page.permalink == '/publications/' or page.video_previews %}
+  <script defer src="{{ '/assets/js/video-previews.js' | relative_url | bust_file_cache }}"></script>
+{% endif %}
+
 {% if site.enable_medium_zoom %}
   <!-- Medium Zoom JS -->
   <script

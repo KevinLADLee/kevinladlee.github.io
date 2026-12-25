@@ -1,8 +1,9 @@
 ---
 layout: page
 title: RoboRTS
-description: An open-source framework for robot real-time strategy research
-img: https://raw.githubusercontent.com/RoboMaster/RoboRTS/master/doc/images/showcase.gif
+description: A ROS framework for motion planning and decision-making in the RoboMaster AI Challenge.
+img: /assets/img/roborts.webp
+image_alt: RoboMaster mobile robot
 importance: 1
 category: Robotics
 github: RoboMaster/RoboRTS

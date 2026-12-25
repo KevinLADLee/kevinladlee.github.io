@@ -3,20 +3,17 @@
 # -----------------------------------------------------------------------------
 
 title: Chengyang Li (李承阳) # the website title (if blank, full name will be used instead)
-first_name: Cheng Yang
-middle_name: 
+first_name: Chengyang
+middle_name:
 last_name: Li
-contact_note: >
-  You can even add a little note about which of these is the best way to reach you.
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
-footer_text: >
-  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+chinese_name: 李承阳
+description: >-
+  Chengyang Li is a PhD student at the University of Hong Kong working on robot infrastructure, robot navigation and motion planning.
+footer_text: >-
+  Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
+keywords: Chengyang Li, 李承阳, HKU, robot infrastructure, robot navigation, motion planning, robotics simulation, spatial memory
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: navigation.svg
 
 url: https://kevinladlee.github.io # the base hostname & protocol for your site
 baseurl:   # the subpath of your site, e.g. /blog/. Leave blank for root
@@ -54,14 +51,14 @@ external_services:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: false
 socials_in_search: true
 posts_in_search: true
 bib_search: true
 
 # Dimensions
-max_width: 930px
+max_width: 1060px
 
 # TODO: add layout settings (single page vs. multi-page)
 
@@ -130,17 +127,7 @@ disqus_shortname: al-folio # put your disqus shortname
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
 # Optional: Set default categories and tags for posts from each source.
-external_sources:
-  - name: medium.com
-    rss_url: https://medium.com/@al-folio/feed
-    categories: [external-posts]
-    tags: [medium]
-  - name: Google Blog
-    posts:
-      - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
-        published_date: 2024-05-14
-    categories: [external-posts]
-    tags: [google]
+external_sources: []
 
 # -----------------------------------------------------------------------------
 # Newsletter
@@ -202,6 +189,7 @@ exclude:
   - package.json
   - package-lock.json
   - _pages/about_einstein.md
+  - _posts/2020-09-28-twitter.md # Template demo fetches external tweets during each build.
   - purgecss.config.js
   - README.md
   - readme_preview/
@@ -337,6 +325,8 @@ filtered_bibtex_keywords:
     pmid,
     poster,
     preview,
+    preview_alt,
+    preview_video,
     selected,
     slides,
     supp,
@@ -410,7 +400,7 @@ enable_darkmode: true # enables switching between light/dark modes
 enable_navbar_social: false # enables displaying social links in the navbar on the about page
 enable_project_categories: true # enables categorization of projects into multiple categories
 enable_medium_zoom: true # enables image zoom feature (as on medium.com)
-enable_progressbar: true # enables a horizontal progress bar linked to the vertical scroll position
+enable_progressbar: false
 enable_video_embedding: false # enables video embedding for bibtex entries. If false, the button opens the video link in a new window.
 
 # -----------------------------------------------------------------------------
@@ -646,9 +636,7 @@ third_party_libraries:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
+jekyll_get_json: [] # Use _data/cv.yml for the CV instead of the sample JSON resume.
 
 jsonresume:
   - basics

@@ -1,10 +1,17 @@
 - title: Education
   type: time_table
   contents:
+    - title: PhD student
+      institution: The University of Hong Kong
+      year: Present
+      description:
+        - Research on robot navigation and motion planning in dynamic environments
+        - Co-developed wheeled and quadruped platforms for navigation experiments at HKU
     - title: Master of Philosophy in Robotics and Autonomous Systems
       institution: The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China
       year: 2022 - 2024
-      description: Red Bird Program
+      description:
+        - Red Bird Program
     - title: Bachelor of Engineering in Computer Science and Technology
       institution: Southern University of Science and Technology, Shenzhen, China
       year: 2014 - 2018
@@ -28,7 +35,7 @@
         - Built algorithm framework for research applications including behavior decision (BT), path planning (Hybrid A* + OBCA), and trajectory tracking (PurePursuit, PID, MPC)
         - Customized research platforms such as omnidirectional wheel mobile robots
         - Collaborated on autonomous driving and federated learning research (CarlaINVS, CarlaFLCAV)
-    - title: Intern -> Robotics Algorithm Engineer
+    - title: Robotics Algorithm Engineer (initially an intern)
       institution: DJI (Shenzhen, China)
       year: Nov 2017 - Feb 2019
       description:
@@ -41,12 +48,20 @@
 - title: Open Source Projects
   type: time_table
   contents:
-    - title: <a href="https://github.com/RoboMaster/RoboRTS">RoboRTS</a>
-      year: 2017-2019
-      description: "An open-source framework for robot real-time strategy research, used in ICRA RoboMaster 2018/2019 AI Challenge. 787 stars, 346 forks. Related projects: RoboRTS-Edu-SLAM, RoboRTS-Tutorial."
+    - title: <a href="https://github.com/hanruihua/ir-sim">IR-SIM</a>
+      description:
+        - Contributed to a lightweight simulator for developing and benchmarking robot navigation algorithms.
+    - title: <a href="https://github.com/KevinLADLee/neupan_ros2">NeuPAN ROS 2</a>
+      description:
+        - ROS 2 implementation of NeuPAN for robot navigation from laser scans.
     - title: <a href="https://github.com/KevinLADLee/carla_dataset_tools">carla_dataset_tools</a>
-      year: 2020-2022
-      description: "Data collection tool based on Carla Python API. 73 stars, 17 forks. Related projects: <a href=https://github.com/SIAT-INVS/CarlaFLCAV>CarlaFLCAV</a> (82 stars), <a href=https://github.com/zijianzhang/CARLA_INVS>CARLA_INVS</a> (55 stars)."
+      year: 2020 - 2022
+      description:
+        - Data collection tools built on the CARLA Python API, with applications in <a href="https://github.com/SIAT-INVS/CarlaFLCAV">CarlaFLCAV</a> and <a href="https://github.com/zijianzhang/CARLA_INVS">CARLA_INVS</a>.
+    - title: <a href="https://github.com/RoboMaster/RoboRTS">RoboRTS</a>
+      year: 2017 - 2019
+      description:
+        - Robotics framework used in the ICRA RoboMaster AI Challenge in 2018 and 2019. Related projects include RoboRTS-Edu-SLAM and RoboRTS-Tutorial.
 
 - title: Honors and Awards
   type: time_table
@@ -60,9 +75,11 @@
   contents:
     - title: Robotics
       items:
-        - Autonomous Driving
+        - Robot Infrastructure and Simulation
+        - Robot Navigation and Spatial Memory
         - Motion Planning
         - SLAM
+        - Autonomous Driving
     - title: Computer Vision
       items:
         - Point Cloud Processing

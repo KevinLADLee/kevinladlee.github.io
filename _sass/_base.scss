@@ -734,11 +734,18 @@ footer.sticky-bottom {
   }
 
   h2.bibliography {
-    color: var(--global-divider-color);
-    border-top: 1px solid var(--global-divider-color);
-    padding-top: 1rem;
-    margin-top: 2rem;
-    text-align: right;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 1.5rem 0 1rem;
+    font-size: 1.4rem;
+    font-weight: 500;
+
+    &::after {
+      content: "";
+      flex: 1;
+      border-top: 1px solid var(--global-divider-color);
+    }
   }
 
   ol.bibliography {
@@ -749,38 +756,78 @@ footer.sticky-bottom {
     li {
       margin-bottom: 1rem;
 
-      .preview {
+      &:not(.unloaded) ~ li {
+        margin-top: 1.25rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--global-divider-color);
       }
 
-      .abbr {
-        margin-bottom: 0.5rem;
+      .publication-media {
+        display: flex;
+        align-items: center;
+        justify-content: center;
 
-        abbr {
-          display: inline-block;
-          background-color: var(--global-theme-color);
-          margin-bottom: 0.5rem;
-          color: var(--global-card-bg-color) !important;
-
-          a {
-            color: white;
-
-            &:hover {
-              text-decoration: none;
-            }
-          }
+        @media (max-width: 575px) {
+          margin-bottom: 1rem;
         }
+      }
 
-        .award {
-          color: var(--global-theme-color) !important;
-          border: 1px solid var(--global-theme-color);
+      .preview {
+        display: block;
+        width: 100%;
+        max-height: 208px;
+        object-fit: contain;
+        border-radius: 8px;
+        background: #fff;
+        box-shadow: 0 0 0 1px var(--global-divider-color);
+      }
+
+      .venue {
+        display: inline-block;
+        line-height: 1.1;
+        text-decoration: none;
+        white-space: nowrap;
+        vertical-align: 0.16em;
+        font-size: 0.72rem;
+        font-weight: 650;
+        letter-spacing: 0.02em;
+        margin-right: 0.35rem;
+        padding: 0.3em 0.55em;
+        border-radius: 4px;
+        background: var(--tint);
+        color: var(--global-theme-color);
+        box-shadow: none;
+
+        a {
+          color: inherit;
         }
       }
 
       .title {
-        font-weight: bolder;
+        display: inline;
+        font-size: 1.075rem;
+        letter-spacing: -0.018em;
+        font-weight: 620;
+      }
+
+      .author,
+      .periodical {
+        color: var(--global-text-color-light);
+        line-height: 1.6;
+        font-size: 0.91rem;
+      }
+
+      .periodical {
+        margin-top: 0.2rem;
+
+        em {
+          color: inherit;
+        }
       }
 
       .author {
+        margin-top: 0.45rem;
+
         a {
           border-bottom: 1px dashed var(--global-theme-color);
 
@@ -791,7 +838,7 @@ footer.sticky-bottom {
         }
 
         > em {
-          border-bottom: 1px solid;
+          font-weight: 650;
           font-style: normal;
         }
 
@@ -808,17 +855,25 @@ footer.sticky-bottom {
       }
 
       .links {
-        a.btn {
-          color: var(--global-text-color);
-          border: 1px solid var(--global-text-color);
-          padding-left: 1rem;
-          padding-right: 1rem;
-          padding-top: 0.25rem;
-          padding-bottom: 0.25rem;
-          margin-left: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+        margin-top: 0.75rem;
 
-          &:hover {
-            color: var(--global-theme-color);
+        a.btn {
+          font-size: 0.78rem;
+          font-weight: 520;
+          line-height: 1.5;
+          text-transform: none;
+          color: var(--global-theme-color);
+          border: 1px solid var(--global-divider-color);
+          border-radius: 5px;
+          padding: 0.25rem 0.68rem;
+          margin: 0;
+
+          &:hover,
+          &:focus-visible {
+            background: var(--tint);
             border-color: var(--global-theme-color);
           }
         }
@@ -1210,7 +1265,7 @@ nav[data-toggle="toc"] {
 
 .medium-zoom-overlay,
 .medium-zoom-image--opened {
-  z-index: 999;
+  z-index: 1050;
 }
 
 #toc-sidebar {
@@ -1417,7 +1472,7 @@ ninja-keys::part(ninja-input-wrapper) {
 // highlight-search-term
 ::highlight(search) {
   background-color: var(--global-theme-color);
-  color: var(--global-text-color);
+  color: var(--global-bg-color);
 }
 
 figure.cover {
