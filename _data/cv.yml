@@ -88,11 +88,3 @@
       items:
         - Federated Learning
         - Reinforcement Learning
-
-- title: Skills
-  type: list
-  contents:
-    - <u>Programming:</u> C++, Python, Bash
-    - <u>Robotics:</u> ROS, ROS2
-    - <u>Tools:</u> Git, Docker, LaTeX, SolidWorks, UE4
-    - <u>Languages:</u> Chinese (Native), English (Fluent in reading, writing, and daily conversation)

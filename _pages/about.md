@@ -5,7 +5,6 @@ permalink: /
 profile:
   image: prof_pic.jpg
   alt: Chengyang Li standing at the foot of a giant tree
-  location: 
 
 selected_papers: true
 announcements:

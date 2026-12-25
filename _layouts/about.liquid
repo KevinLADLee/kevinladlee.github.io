@@ -14,12 +14,10 @@ layout: default
     <div class="portrait">
       {% assign image_path = page.profile.image | prepend: 'assets/img/' %}
       {% include figure.liquid path=image_path loading="eager" alt=page.profile.alt sizes="(max-width: 700px) 22vw, 268px" cache_bust=true %}
-      <p><i class="ti ti-map-pin" aria-hidden="true"></i> {{ page.profile.location | escape }}</p>
     </div>
     <div class="biography">{{ content }}</div>
     <div class="contact-links">
       {% assign socials = site.data.socials %}
-      <a href="mailto:{{ socials.email }}"><i class="ti ti-mail" aria-hidden="true"></i> {{ socials.email }}</a>
       <a href="https://scholar.google.com/citations?user={{ socials.scholar_userid }}"
         ><i class="ti ti-school" aria-hidden="true"></i> Google Scholar</a
       >

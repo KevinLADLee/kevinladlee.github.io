@@ -179,16 +179,6 @@ a {
     object-fit: cover;
     object-position: center bottom;
   }
-
-  p {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 0.7rem 0 0;
-    font-size: 0.83rem;
-    gap: 0.35rem;
-    color: var(--global-text-color-light);
-  }
 }
 
 .biography {
@@ -535,14 +525,8 @@ footer.sticky-bottom {
     }
   }
 
-  .portrait {
-    p {
-      display: none;
-    }
-
-    img {
-      border-radius: 8px;
-    }
+  .portrait img {
+    border-radius: 8px;
   }
 
   .biography {
@@ -576,10 +560,6 @@ footer.sticky-bottom {
     bottom: 8px;
     width: 32px;
     height: 32px;
-  }
-
-  .contact-links a:first-child {
-    flex-basis: 100%;
   }
 
   #navbar .navbar-nav {
