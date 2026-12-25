@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 372" width="960" height="558" role="img" aria-labelledby="title">
+  <title id="title">UAV navigation over a geo-registered point cloud — schematic</title>
+  <defs>
+    <linearGradient id="sky" x2="0.25" y2="1">
+      <stop stop-color="#09172e"/><stop offset="1" stop-color="#123652"/>
+    </linearGradient>
+    <pattern id="ground" width="20" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0 5 10 0 20 5 10 10Z" fill="none" stroke="#377196" stroke-width=".55"/>
+      <circle cx="10" cy="5" r="1.2" fill="#95ddee"/>
+    </pattern>
+    <pattern id="points" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.45" fill="#a8faf1"/>
+    </pattern>
+    <g id="block" stroke="#65cfd6" stroke-width=".8">
+      <path d="M0 0 65 32 65 105 0 73Z" fill="#17496d"/>
+      <path d="M65 32 118 6 118 79 65 105Z" fill="#092541"/>
+      <path d="M0 0 53 -26 118 6 65 32Z" fill="#328d9d"/>
+      <path d="M0 0 53 -26 118 6V79L65 105 0 73Z" fill="url(#points)" stroke="none"/>
+    </g>
+    <g id="rotor">
+      <ellipse rx="24" ry="8" fill="#d9f4ff" fill-opacity=".2" stroke="#f0ffff" stroke-width="2"/>
+      <circle r="4" fill="#fff"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H640V372H0Z"/>
+  <path fill="url(#ground)" d="M-10 230 310 75 660 242V372H-10Z"/>
+  <use href="#block" transform="translate(32 180) scale(.72)"/>
+  <use href="#block" transform="translate(142 135) scale(.91)"/>
+  <use href="#block" transform="translate(430 142) scale(.65)"/>
+  <use href="#block" transform="translate(520 190) scale(.92)"/>
+  <path d="M-5 138Q98 45 194 78T340 94" fill="none" stroke="#ffbd54" stroke-width="5" stroke-dasharray="11 8"/>
+  <path d="M340 98 205 259 351 327 473 257Z" fill="#f4bc56" opacity=".16"/>
+  <path d="M340 98 205 259 351 327 473 257 340 98 351 327" fill="none" stroke="#ffdd83" stroke-width="2" stroke-dasharray="6 6"/>
+  <ellipse cx="340" cy="253" rx="64" ry="28" fill="none" stroke="#ffd38b" stroke-width="2"/>
+  <ellipse cx="340" cy="253" rx="14" ry="6" fill="#ffca61"/>
+  <g transform="translate(340 88)">
+    <path d="M-53 -23 53 23M-53 23 53 -23" stroke="#f1f9ff" stroke-width="8"/>
+    <use href="#rotor" x="-53" y="-23"/><use href="#rotor" x="53" y="23"/>
+    <use href="#rotor" x="-53" y="23"/><use href="#rotor" x="53" y="-23"/>
+    <rect x="-27" y="-12" width="54" height="28" rx="10" fill="#eefaff"/>
+    <circle cy="11" r="10" fill="#0e3049" stroke="#80f5f7" stroke-width="4"/>
+  </g>
+  <use href="#block" transform="translate(60 278) scale(1.25)"/>
+  <use href="#block" transform="translate(441 296) scale(1.09)"/>
+  <text x="25" y="38" fill="#deedff" font-family="sans-serif" font-size="19" letter-spacing="3">SCHEMATIC</text>
+</svg>
