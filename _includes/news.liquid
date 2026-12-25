@@ -9,7 +9,7 @@
       <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %e, %Y' }}</time>
       <div>
         {% if item.inline %}
-          {{ item.content | emojify }}
+          {{ item.content }}
         {% else %}
           <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
         {% endif %}
