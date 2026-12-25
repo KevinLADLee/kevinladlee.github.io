@@ -228,10 +228,46 @@ button:focus-visible {
   gap: 0.6rem 1.2rem;
   margin-top: 0.5rem;
 
-  a {
+  a,
+  button {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
+  }
+
+  button {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--global-theme-color);
+    font: inherit;
+    text-underline-offset: 0.18em;
+
+    &:hover,
+    &[aria-expanded="true"] {
+      color: var(--global-hover-color);
+      text-decoration: underline;
+    }
+  }
+
+  #email-details:not([hidden]) {
+    order: 1;
+    flex: 0 0 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem 0.75rem;
+
+    a {
+      overflow-wrap: anywhere;
+      user-select: all;
+    }
+
+    button {
+      padding: 0.2rem 0.6rem;
+      border-radius: 5px;
+      background: var(--tint);
+    }
   }
 
   i {
@@ -576,6 +612,19 @@ footer.sticky-bottom {
 }
 
 @media (max-width: 575px) {
+  .contact-links {
+    column-gap: 0.75rem;
+
+    a,
+    button {
+      gap: 0.3rem;
+    }
+
+    i {
+      font-size: 1.1rem;
+    }
+  }
+
   :root #back-to-top {
     right: 6px;
     bottom: 8px;
@@ -591,5 +640,20 @@ footer.sticky-bottom {
 
   .section-heading h2 {
     font-size: 1.7rem;
+  }
+}
+
+@media (max-width: 414px) {
+  .contact-links {
+    justify-content: space-between;
+    column-gap: 0.5rem;
+
+    > a,
+    > button {
+      flex-direction: column;
+      gap: 0.2rem;
+      min-width: 2.5rem;
+      min-height: 44px;
+    }
   }
 }

@@ -22,6 +22,10 @@ end
 
 pages.each do |page|
   document = Nokogiri::HTML5(File.read(page))
+  # The contact address should only appear after the visitor opens the email control.
+  if document.at_css('a[href^="mailto:"]') || document.at_css("body").text.match?(/[\w.+-]+@[\w.-]+\.[a-z]{2,}\b/i)
+    errors << "Exposed email address in #{page}"
+  end
   document.css("[href], [src], [poster], [srcset]").each do |element|
     %w[href src poster].each do |attribute|
       check.call(page, element[attribute]) if element[attribute]
