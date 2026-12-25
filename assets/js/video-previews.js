@@ -1,1 +1,40 @@
-(()=>{function e(e){!a.has(e)||document.hidden?e.pause():n.matches||navigator.connection?.saveData||d.has(e)||e.play().catch(()=>{})}const t=document.querySelectorAll("video[data-preview]");if(!t.length||!("IntersectionObserver"in window))return;const n=window.matchMedia("(prefers-reduced-motion: reduce)"),a=new Set,d=new WeakSet,o=new IntersectionObserver(t=>{for(const{target:n,intersectionRatio:d}of t)d>=.35?a.add(n):a.delete(n),e(n)},{threshold:.35});t.forEach(e=>{e.addEventListener("pause",()=>{!a.has(e)||document.hidden||n.matches||d.add(e)}),e.addEventListener("play",()=>d.delete(e)),o.observe(e)}),document.addEventListener("visibilitychange",()=>a.forEach(e)),n.addEventListener("change",()=>a.forEach(t=>n.matches?t.pause():e(t)))})();
+// Leave native controls available when autoplay is disabled or unsupported.
+(() => {
+  const videos = document.querySelectorAll("video[data-preview]");
+  if (!videos.length || !("IntersectionObserver" in window)) return;
+
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const visible = new Set();
+  const paused = new WeakSet();
+
+  function update(video) {
+    if (!visible.has(video) || document.hidden) {
+      video.pause();
+    } else if (!reducedMotion.matches && !navigator.connection?.saveData && !paused.has(video)) {
+      video.play().catch(() => {
+        // The browser may require a user gesture to start playback.
+      });
+    }
+  }
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      for (const { target, intersectionRatio } of entries) {
+        if (intersectionRatio >= 0.35) visible.add(target);
+        else visible.delete(target);
+        update(target);
+      }
+    },
+    { threshold: 0.35 }
+  );
+
+  videos.forEach((video) => {
+    video.addEventListener("pause", () => {
+      if (visible.has(video) && !document.hidden && !reducedMotion.matches) paused.add(video);
+    });
+    video.addEventListener("play", () => paused.delete(video));
+    observer.observe(video);
+  });
+  document.addEventListener("visibilitychange", () => visible.forEach(update));
+  reducedMotion.addEventListener("change", () => visible.forEach((video) => (reducedMotion.matches ? video.pause() : update(video))));
+})();
